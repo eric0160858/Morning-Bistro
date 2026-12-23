@@ -37,10 +37,10 @@ export const STORE_BRANCHES: StoreBranch[] = [
 ];
 
 export const DELIVERY_MAP_IMAGE =
-  'https://lh3.googleusercontent.com/aida/ALJJyrAc5OBcLU6Wo91WHgO5Jvh-3RiGriWjVP2x5IFSz9ySmNRyGK044wciLoT4em_kCy97dRrlZ4pRNeTIuikK17FZZnHt8IETNQwaiRWLCZ9hLrGna0qOHaDu1cAJhtJSW7gfg6-VZY7cIVRoQOs-1364gDUfLKuFQO20B5U3LbsZrwHoELgOgbKXgJ6cFlYu3xS-bRf6ybZ1hqkaLWnnl88uL2DpDWJDCfRju-bTdDm2B4LTH2mRHEk4rDo';
+  import.meta.env.BASE_URL + 'images/track-1.jpg';
 
 export const COURIER_AVATAR_IMAGE =
-  'https://lh3.googleusercontent.com/aida/ALJJyrD5MzPGBdYGAteGlJM9rDDAdqsluBFyQruXy9uDOTkNTylm7wetjc6PZjtGKoQE77ZQuDMUTzY6S9cfUEqLqp0idIP3JBJIH8FjyST2aBzXWG-8DFtfX97IgXX7j4iXCmbGmz5kYzybn7IBmxCPMNn8lfNIb1YWPQI2Tz107zjsp3bGbkU1WRT152RTYy36Qt1mmYHKSuQaBZ5FVODj7Ohs-_o5tIqdc2G5UO-SNfPg_1R_PuxcfSPbjg';
+  import.meta.env.BASE_URL + 'images/track-2.jpg';
 
 export const MENU_ITEMS: MenuItem[] = [
   {
@@ -51,7 +51,7 @@ export const MENU_ITEMS: MenuItem[] = [
     shortDesc: '直火焦香松阪豬，搭季節漬物',
     fullDesc: '直火焦香松阪豬，搭配台梗九號越光米與季節漬物',
     imageUrl:
-      'https://lh3.googleusercontent.com/aida/ALJJyrDof_QeN11ZKpgbny-GgJ6EcUBmvJKzpaMSnFSRul5kP6Y5tPMgI0ETM91MOLD9w3eVAV9EcCD2-erj6wvdWhTvCYxuwpPWhs7C3q5j01HOPwoOTDAfowNYBsALJIWjkQv4KVyIu0c43n-cAMfgp3v3titXMz9qczjeNSGjzIAHwkwa1CyEjSxLh2xgIiBTHiGPP-jWHlHTcFs7qGzc6QUlwv9rrFiy844xmq4mCCDu5iKjr3dFoNaW5Vui50Ff',
+      import.meta.env.BASE_URL + 'images/meal-1.jpg',
     badge: '本季主廚限定',
     badgeVariant: 'primary',
     isFeaturedSlide: true,
@@ -64,7 +64,7 @@ export const MENU_ITEMS: MenuItem[] = [
     shortDesc: '柴魚昆布高湯、現磨山葵',
     fullDesc: '手沖柴魚昆布高湯，佐炙燒挪威鮭魚與脆海苔絲',
     imageUrl:
-      'https://lh3.googleusercontent.com/aida/ALJJyrDXjjWdirjga4paJoeHZQBgd1T4t0094blNzhrQp49y4nxzkdHbFvZWLQ-CIMSBy7-AO4SqADAmwe4lcmkfRy4IPW9le8bnLWcjzkBnNm9tg72LhcYZwQbnvEB9TR26Ap9hPamn-maStgg8M1_LVIwiTLxB40pxAvdtMDaMs4MiWEwPPomDGQLl4b9VtDEZQfl3djaPGi90W7MILo-yAODuCXCv2cmajtLPcnjTpMcBbsbLmBzWKPrOweIZPkcSIQ',
+      import.meta.env.BASE_URL + 'images/meal-2.jpg',
     badge: '職人湯泡飯',
     badgeVariant: 'tertiary',
     isFeaturedSlide: true,
@@ -78,7 +78,7 @@ export const MENU_ITEMS: MenuItem[] = [
     shortDesc: '薄鹽熟成鯖魚、清香柚子胡椒',
     fullDesc: '薄鹽熟成鯖魚佐現榨檸檬與清香柚子胡椒',
     imageUrl:
-      'https://lh3.googleusercontent.com/aida/ALJJyrAOGzOHGzCcyIJi2oG2zmmP7ONWoLdPcPMP8_WC6NRjI9IjXRuQ6WmZ7jyXOQ9M5bXubtnJ1LDGgpo_p8Ts2S3nlOGhSP0h53fglZDKA4JJZyAzgyXWjkygpcng1PRQS3a18B8Nj5xNMHJGB9F2cMaHTHyRgAAsq9ZpzNVD1Xw-VJHGmi0zVuhR5Ms_Gt63vX_O65Eat91c2ZrPD87ZNScQ4qQ-4SEgIGK-gxd8j3J1_wy3mCbcukTI',
+      import.meta.env.BASE_URL + 'images/meal-3.jpg',
     badge: '每日鮮魚',
     badgeVariant: 'secondary',
     isFeaturedSlide: true,
@@ -92,7 +92,7 @@ export const MENU_ITEMS: MenuItem[] = [
     shortDesc: '黑豚厚切里肌、現磨芝麻豬排醬',
     fullDesc: '嚴選台灣黑豚厚切里肌，現炸酥脆金黃，附現磨白芝麻豬排醬',
     imageUrl:
-      'https://lh3.googleusercontent.com/aida/ALJJyrD124mPNj7BP8j8-tvzILkp_Ch7lz2GMhGdPMw62xTD6f3ysdjFVKGzMv7u3u0l9yfy7euQu88bmhDYC_D5bPMKlnw6kvTXc8YL0sWTIw4Xvw98YLUn6VLS02WGDMyI4wma_Cd8Tr6ocWgT2fyRnWqjHY0keKvt_dCov7LX5ivl_fQfFhrGnn7lUE7Lhye33rzgF5OWrMF0iN2_KcNavWiDourU6PvNN5PtHJA6Zo-nK5Z3VHjUX1XerJnglQ',
+      import.meta.env.BASE_URL + 'images/meal-4.jpg',
     badge: '新登場',
     badgeVariant: 'primary',
   },
@@ -104,7 +104,7 @@ export const MENU_ITEMS: MenuItem[] = [
     shortDesc: '大草蝦雙尾、時蔬天婦羅與蘿蔔泥',
     fullDesc: '兩尾大草蝦搭配季節時蔬酥炸，佐蘿蔔泥柴魚天婦羅醬汁',
     imageUrl:
-      'https://lh3.googleusercontent.com/aida/ALJJyrC3PIMlUWlghlZtqfJcS2vneQhDpv09oGVc3UPUg1CBEdmXK7DpDbn_wU_RgwbnLKZ2TcDN57Lt0-hHBJcQ-18NOQ274XyTu1FSDU3jCcL7HATYcLWnnLqyT_hXgAsRKtx0hSvyr4QeWbBoiv5BHNuT5uf2Q3gcfLb-mVtGSICW_EozbzUjrJrtGn62RXWRjUS5bHAgSiikdvi-t40TUXJF9SoxvB5tNSWWwQTkB1gA0pUOSwGVSssCABLxCpXwaw',
+      import.meta.env.BASE_URL + 'images/meal-5.jpg',
   },
   {
     id: 'beef-donburi',
@@ -114,7 +114,7 @@ export const MENU_ITEMS: MenuItem[] = [
     shortDesc: '牛五花、秘製燒肉醬與蔥花',
     fullDesc: '油花豐潤牛五花佐秘製烤肉醬，搭蔥花與溫泉蛋黃',
     imageUrl:
-      'https://lh3.googleusercontent.com/aida/ALJJyrAa8k7EW9GQKIzSWSHNPjtOIEh39VcL_Lw8YQUsB2RNpCxXxTPLVpZ5lkSPgTtuaIF2gAIJ8D70I4WFOF_G2TiIwb1d2HK4L627kXhUAcQKgH0eWQzlUWhfbP13HxcwhXM_ljJQL8X4c32K6V87cCBtdSnVocg-dYW5xTqDixsuzHxC0LN69CYsnT5YZBzmDjC0oyZv_FI98UzjdswAePIT86Yvj5jFpCnhooh07hbGaSKfUaYSpIElDKzzAA',
+      import.meta.env.BASE_URL + 'images/meal-6.jpg',
     badge: '人氣',
     badgeVariant: 'primary',
   },
@@ -126,7 +126,7 @@ export const MENU_ITEMS: MenuItem[] = [
     shortDesc: '厚切豬五花、甘甜醬油露',
     fullDesc: '厚切台灣豬五花直火逼油焦香，刷上甘甜醬油露',
     imageUrl:
-      'https://lh3.googleusercontent.com/aida/ALJJyrCMoviTl72i4nJlHp6cz_pdcsfmom7L_6AGB6ZXl9_JBEdq6F3MoXrd2atZeo7rduipDcorGetcPVBjhb1ojXKWom4fiPjWOTBIHPzJwc6bvHIxnGsfurAfozvK6ChzZ27kawKs9prwHot4f_26tr1Cmhd5VpK6BDoyGBXVlco-_rP4HuWrlF3r61YxEXg05Sk6HQUt2FYP01SSXCxglaHyp5em3rOL1k8AAl3aNd-2Xa9pjmWY9AKQkyb5Vw',
+      import.meta.env.BASE_URL + 'images/meal-7.jpg',
   },
   {
     id: 'chicken-donburi',
@@ -136,7 +136,7 @@ export const MENU_ITEMS: MenuItem[] = [
     shortDesc: '去骨雞腿排、炭烤照燒醬',
     fullDesc: '去骨溫體雞腿排炭烤至外皮微酥，淋上照燒醬汁',
     imageUrl:
-      'https://lh3.googleusercontent.com/aida/ALJJyrCdaX5k6iQ5lzviGpQboGprAddItCnDhX0nYviu6r84tw_-re31q-2vYHeAFfgHeDnzrkda7HdOKRY4m2xn4rnuDnrc42ymvWRYKfxQpomjfPyJTTn6F7pBwl_DLUPpvD9DnUDtVOQBxn-Lx9MvHkSndKYhnkvxf_pAVD4nRxRCisLPzZ6IyZFkXji-IkrBW3RwzVG4vV81Y0JiTJZnbgWLlEohJqhYFXVoLhLkKb-ROD589YQshzLh_NlyDMdS',
+      import.meta.env.BASE_URL + 'images/meal-8.jpg',
   },
   {
     id: 'karaage',
@@ -146,7 +146,7 @@ export const MENU_ITEMS: MenuItem[] = [
     shortDesc: '秘製蒜香醃料、柚子美乃滋',
     fullDesc: '去骨雞腿肉現炸金黃，搭配自製柚子美乃滋',
     imageUrl:
-      'https://lh3.googleusercontent.com/aida/ALJJyrCb-Q1E6YU6jqFJgyLW8m0qkE7ZnvQMSuXqqhYsZET_TjUnhqm_uQHl3v91sG3hCFPkETHazE9I2CaBmn5VdKD_m1ZZnW5oG3IvvplKRv6PHOaShnc2WapJ_K7sKwif0E9ZS4YpZCYlekYsrGTsBEwiZ87OyUAK4DnhHL25wJ_Kg8zlr9hfotOIghx3w1rmFBL9THiXzlhY697mJknLC3gbsNsuASbKZOd4O_pviRR4W4gUJHrj',
+      import.meta.env.BASE_URL + 'images/meal-9.jpg',
     badge: '人氣加點 Top 1',
     badgeVariant: 'primary',
     isFeaturedSlide: true,
@@ -160,7 +160,7 @@ export const MENU_ITEMS: MenuItem[] = [
     shortDesc: '赤味噌刷醬微烤（兩入）',
     fullDesc: '赤味噌刷醬微烤外皮，包覆脆海苔（一份兩入）',
     imageUrl:
-      'https://lh3.googleusercontent.com/aida/ALJJyrAYiLN-HKIB1GD5nIf2sjYDlSQxHE3UF1LuPrniMI193kSWFnOFmV6qShXhfvTF99_2HwXINxemyN4UvbdH5-tqFMZYt3ZsmXbp0juzHu_4SVjxV29mCNGnm6LhSbS90yaNBJ165dlzjOqMkAGm7TocOmK865UnJV4PZuBgK9SbusxDIlYKRzUvS0mDDQPMPJrZyjBklxWDB0KtoGgqRQ9e7ILwWEcvz0TPirDXYZ-egdcSDrk9kQ',
+      import.meta.env.BASE_URL + 'images/meal-10.jpg',
   },
   {
     id: 'tempura-platter',
@@ -170,7 +170,7 @@ export const MENU_ITEMS: MenuItem[] = [
     shortDesc: '栗子南瓜、紫地瓜與鮮香菇',
     fullDesc: '栗子南瓜、紫地瓜、鮮香菇現炸酥脆，附抹茶海鹽',
     imageUrl:
-      'https://lh3.googleusercontent.com/aida/ALJJyrCI9ouQfpDPeSgo0REaBbraeciBGwdMhczz-UEMIPr0mEk_sDM96gZV65Eb60o_z3JiuHEwpaGqTK37A8N2PGUcCNaCFXmyRTT0LK27Wa6BCDeDABddAlMWWBBsvZByqAQ3pWOi5qEldfQgemuAMRGXiToTwIArk2dw0K-LATtoUH64b1bRgK05LdC5mlA-HGeigxyL_nSy2A3JfPLIos_GfSbpAOVnejRpNNFgelgztTKNW5Bp60maPOTWA7mMYA',
+      import.meta.env.BASE_URL + 'images/meal-11.jpg',
   },
   {
     id: 'hojicha-latte',
@@ -180,7 +180,7 @@ export const MENU_ITEMS: MenuItem[] = [
     shortDesc: '低溫慢焙茶葉、小農鮮乳',
     fullDesc: '低溫慢焙茶葉搭配小農鮮乳，溫潤不苦澀',
     imageUrl:
-      'https://lh3.googleusercontent.com/aida/ALJJyrAPc2y7UvYgW6cFzn-7OE03znTMhyrPNU0yzxTLN3rZxvr2OG3LgH8caGUHXh4YsN0fgAqmyZ_8cZZUCIr5PViDgeFY7gG31RTSEBr4jLmtRvtgtcB0zcZiL-uAijjQ7y3ZcVmO-Y3KErFAWG0H-FEL398NEdoNw5ePf3mKtv53ELhRdkwPjBOcLqfDST11g4XH9ftp6IQRw6BgQFebv85fBiyY8MMBiBFLkNoo04PUPeNaLxrmi-hOusF37mk',
+      import.meta.env.BASE_URL + 'images/meal-12.jpg',
     isPopularPairing: true,
   },
 ];

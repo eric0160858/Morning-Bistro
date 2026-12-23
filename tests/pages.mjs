@@ -12,3 +12,8 @@ test('Pages assets and demo-only content',()=>{
  assert.doesNotMatch(js,/GEMINI_API_KEY|github_pat_|ghp_|BEGIN .*PRIVATE KEY|localStorage|0912-345-678|morning2026/)
  }
 })
+test('all twelve meals and both delivery images ship with the site',()=>{
+ for(const [group,count] of [['meal',12],['track',2]]){
+  for(let i=1;i<=count;i++) assert.ok(existsSync('dist/images/'+group+'-'+i+'.jpg'))
+ }
+})
